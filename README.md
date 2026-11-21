@@ -66,6 +66,16 @@ Abra os notebooks em ordem:
 2. `notebooks/02_silver.ipynb` — limpeza, tipagem, tratamento de ausências e padronização;
 3. `notebooks/03_gold.ipynb` — agregações necessárias para responder às perguntas do projeto.
 
+Com o Jupyter Notebook:
+
+```powershell
+jupyter notebook
+```
+
+Depois, abra `notebooks/01_bronze.ipynb` e execute uma célula por vez com **Shift + Enter**. Para executar todas as células, use **Run > Run All Cells**.
+
+Ao abrir o notebook no VS Code, selecione o kernel `.venv (Python 3.x)` antes da execução.
+
 ### 4. Executar o dashboard
 
 ```powershell
