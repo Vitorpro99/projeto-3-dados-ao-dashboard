@@ -99,9 +99,18 @@ Os dados devem ser coletados do Portal de Dados Abertos do SUS, preservando a re
 
 ## Status
 
-Estrutura inicial criada. Os notebooks, o pipeline e o dashboard serão desenvolvidos por marco:
+Estrutura inicial criada. Marcos concluídos e pendentes:
 
-1. Bronze — Coletar
+1. **Bronze — Concluído:** coleta reproduzível dos arquivos SRAG de 2019 a 2026;
 2. Silver — Preparar
 3. Gold — Responder
 4. Dashboard — Comunicar
+
+### Entrega do marco Bronze
+
+- Notebook executável em `notebooks/01_bronze.ipynb`;
+- Fontes oficiais identificadas no notebook;
+- Download organizado em `data/bronze/`;
+- Arquivos preservados sem limpeza ou transformação;
+- Tratamento simples de falhas, com uma nova tentativa;
+- Arquivos CSV mantidos localmente por serem muito grandes e ignorados pelo `.gitignore`.
